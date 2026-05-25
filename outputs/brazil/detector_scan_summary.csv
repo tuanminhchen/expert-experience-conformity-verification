@@ -1,0 +1,22 @@
+case,n_train_simulated,n_total,detector_id,name_en,geologic_rule_en,adoption_rate,stability,risk_level,recommendation,delta_r2_median,delta_r2_q10,delta_r2_q90,p_delta_positive,delta_r2_mean
+Brazil_Espirito_Santo,80,3655,D0,Unconstrained baseline,"Data-driven only, no geologic constraint",0.0,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,150,3655,D0,Unconstrained baseline,"Data-driven only, no geologic constraint",0.0,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,250,3655,D0,Unconstrained baseline,"Data-driven only, no geologic constraint",0.0,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,80,3655,D1,TOC range bound,TOC within physically plausible interval,1.0,High,Low,Safety-only module,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,150,3655,D1,TOC range bound,TOC within physically plausible interval,1.0,High,Low,Safety-only module,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,250,3655,D1,TOC range bound,TOC within physically plausible interval,1.0,High,Low,Safety-only module,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,80,3655,D2,GR–TOC monotonic,Higher gamma ray tends to associate with higher TOC,0.995,High,Low,Recommended,0.080536076180206,0.034799563223898856,0.19389154876269757,0.98,0.1000673316409538
+Brazil_Espirito_Santo,150,3655,D2,GR–TOC monotonic,Higher gamma ray tends to associate with higher TOC,0.995,High,Low,Recommended,0.07670763835902164,0.024137576315022242,0.17126728369246585,0.985,0.09346914227062003
+Brazil_Espirito_Santo,250,3655,D2,GR–TOC monotonic,Higher gamma ray tends to associate with higher TOC,1.0,High,Low,Recommended,0.06331126059040271,0.017793581579217593,0.1556079598529565,0.99,0.08158113209671093
+Brazil_Espirito_Santo,80,3655,D4,Resistivity–TOC monotonic,Higher deep resistivity tends to associate with higher TOC,0.995,High,Low,Recommended,0.08020313844312635,0.0291703649613257,0.187647504412284,0.975,0.09599588098425008
+Brazil_Espirito_Santo,150,3655,D4,Resistivity–TOC monotonic,Higher deep resistivity tends to associate with higher TOC,1.0,High,Low,Recommended,0.07707901878013565,0.02541525464833073,0.1732862671482321,0.975,0.0904183781262201
+Brazil_Espirito_Santo,250,3655,D4,Resistivity–TOC monotonic,Higher deep resistivity tends to associate with higher TOC,0.995,High,Low,Recommended,0.06386456613578975,0.01548990144545085,0.15069386694187642,0.97,0.07705683648264525
+Brazil_Espirito_Santo,80,3655,D5,RHOB–TOC monotonic (decreasing),Lower bulk density tends to associate with higher TOC,1.0,High,Low,Recommended,0.08410463974241465,0.03587584621535514,0.18064691921079176,0.99,0.09912048589410037
+Brazil_Espirito_Santo,150,3655,D5,RHOB–TOC monotonic (decreasing),Lower bulk density tends to associate with higher TOC,0.995,High,Low,Recommended,0.0749509029066963,0.030614302276920292,0.1722361571059932,0.99,0.09345751148381419
+Brazil_Espirito_Santo,250,3655,D5,RHOB–TOC monotonic (decreasing),Lower bulk density tends to associate with higher TOC,1.0,High,Low,Recommended,0.067150617205769,0.02092314158166409,0.14069693563578767,0.99,0.08194437002564409
+Brazil_Espirito_Santo,80,3655,D6,Combined monotonic (GR + RESD),Joint monotonic trends from GR and resistivity,0.995,High,Low,Recommended,0.1002019772745478,0.03209722205093653,0.24412611080369073,0.975,0.12292112076075268
+Brazil_Espirito_Santo,150,3655,D6,Combined monotonic (GR + RESD),Joint monotonic trends from GR and resistivity,1.0,High,Low,Recommended,0.09035476556664726,0.02164157987745641,0.21659565975580244,0.94,0.10967523668996648
+Brazil_Espirito_Santo,250,3655,D6,Combined monotonic (GR + RESD),Joint monotonic trends from GR and resistivity,0.98,High,Low,Recommended,0.070322562144447,0.0035552144640398,0.18882389645768893,0.91,0.08884451628468476
+Brazil_Espirito_Santo,80,3655,D1+D6,Range + combined monotonic,Range safety bound plus GR/RESD monotonic fusion,0.995,High,Low,Recommended,0.1002019772745478,0.03209722205093653,0.24412611080369073,0.975,0.12292112076075268
+Brazil_Espirito_Santo,150,3655,D1+D6,Range + combined monotonic,Range safety bound plus GR/RESD monotonic fusion,1.0,High,Low,Recommended,0.09035476556664726,0.02164157987745641,0.21659565975580244,0.94,0.10967523668996648
+Brazil_Espirito_Santo,250,3655,D1+D6,Range + combined monotonic,Range safety bound plus GR/RESD monotonic fusion,0.98,High,Low,Recommended,0.070322562144447,0.0035552144640398,0.18882389645768893,0.91,0.08884451628468476

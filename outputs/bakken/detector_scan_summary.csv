@@ -1,0 +1,25 @@
+case,n_train_simulated,n_total,detector_id,name_en,geologic_rule_en,adoption_rate,stability,risk_level,recommendation,delta_r2_median,delta_r2_q10,delta_r2_q90,p_delta_positive,delta_r2_mean
+US_Bakken,40,196,D0,Unconstrained baseline,"Rock-Eval features only, no post-hoc constraint",0.0,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+US_Bakken,60,196,D0,Unconstrained baseline,"Rock-Eval features only, no post-hoc constraint",0.0,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+US_Bakken,80,196,D0,Unconstrained baseline,"Rock-Eval features only, no post-hoc constraint",0.0,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+US_Bakken,40,196,D1,TOC range bound,Non-negative TOC with training-set upper cap,1.0,High,Low,Safety-only module,0.0,0.0,0.0,0.0,0.0
+US_Bakken,60,196,D1,TOC range bound,Non-negative TOC with training-set upper cap,1.0,High,Low,Safety-only module,0.0,0.0,0.0,0.0,0.0
+US_Bakken,80,196,D1,TOC range bound,Non-negative TOC with training-set upper cap,1.0,High,Low,Safety-only module,0.0,0.0,0.0,0.0,0.0
+US_Bakken,40,196,D2,S2–TOC monotonic,Higher S2 pyrolysis yield tends to associate with higher TOC,1.0,High,Low,Recommended,0.13896101617579004,0.07666064338442007,0.22946183650459331,1.0,0.14887435773548036
+US_Bakken,60,196,D2,S2–TOC monotonic,Higher S2 pyrolysis yield tends to associate with higher TOC,0.98,High,Low,Recommended,0.06133387093361965,0.0009474383984311803,0.15118470369707798,0.9,0.0650900992634806
+US_Bakken,80,196,D2,S2–TOC monotonic,Higher S2 pyrolysis yield tends to associate with higher TOC,0.73,Medium,Medium,Use with caution,0.0035099989066015,-0.01080543017755903,0.05304325720766151,0.55,0.014080195425121058
+US_Bakken,40,196,D3,Tmax–TOC monotonic,Thermal maturity trend from Tmax,0.27,Low,High,Rejected by conformity scan,0.0,-0.04739457941418519,0.02496134734585832,0.13,0.00061527878971435
+US_Bakken,60,196,D3,Tmax–TOC monotonic,Thermal maturity trend from Tmax,0.08,Low,High,Rejected by conformity scan,0.0,0.0,0.0,0.01,-0.0019505756024988951
+US_Bakken,80,196,D3,Tmax–TOC monotonic,Thermal maturity trend from Tmax,0.04,Low,High,Rejected by conformity scan,0.0,0.0,0.0,0.0,-0.0029439214954063288
+US_Bakken,40,196,D4,S2–TOC consistency,Soft alignment with S2 = a·TOC + b fitted on training set,1.0,High,Low,Recommended,0.02530751947219645,0.01218182730807686,0.04571399316577281,0.99,0.028061130300027617
+US_Bakken,60,196,D4,S2–TOC consistency,Soft alignment with S2 = a·TOC + b fitted on training set,0.99,High,Low,Recommended,0.01068278617071335,0.00013746989277972006,0.025238339365583146,0.9,0.012524982176018513
+US_Bakken,80,196,D4,S2–TOC consistency,Soft alignment with S2 = a·TOC + b fitted on training set,0.89,Medium,Medium,Use with caution,0.005440304322087,-0.00145626146148134,0.01260116220800493,0.78,0.005529097215782116
+US_Bakken,40,196,D5,HI-range projection,Hydrogen index bounds from training-set quantiles,1.0,High,Low,Recommended,0.0899717453839463,0.023997697317947042,0.2765432086694899,0.97,0.11856581792420455
+US_Bakken,60,196,D5,HI-range projection,Hydrogen index bounds from training-set quantiles,1.0,High,Low,Recommended,0.0429244460057641,0.00082392110728222,0.14082617445682757,0.92,0.058746573232938956
+US_Bakken,80,196,D5,HI-range projection,Hydrogen index bounds from training-set quantiles,0.96,High,Low,Recommended,0.01468113798565035,0.0,0.08896440388748168,0.76,0.03454900891163789
+US_Bakken,40,196,D6,Combined S2 monotonic + S2–TOC,Monotonic S2 trend plus S2–TOC consistency,1.0,High,Low,Recommended,0.15276942368209265,0.0819826690597035,0.24315613578040446,1.0,0.16020349465289052
+US_Bakken,60,196,D6,Combined S2 monotonic + S2–TOC,Monotonic S2 trend plus S2–TOC consistency,0.98,High,Low,Recommended,0.05939332998661255,-0.00038249372664506863,0.15680766589775835,0.88,0.06642396608458574
+US_Bakken,80,196,D6,Combined S2 monotonic + S2–TOC,Monotonic S2 trend plus S2–TOC consistency,0.71,Medium,Medium,Use with caution,0.0008344116308172,-0.01201545129673362,0.051806078491039055,0.51,0.013823464843807429
+US_Bakken,40,196,D1+D6,Range + combined geochemical,Range bound plus S2 monotonic and S2–TOC fusion,1.0,High,Low,Recommended,0.15276942368209265,0.0819826690597035,0.24315613578040446,1.0,0.16020349465289052
+US_Bakken,60,196,D1+D6,Range + combined geochemical,Range bound plus S2 monotonic and S2–TOC fusion,0.98,High,Low,Recommended,0.05939332998661255,-0.00038249372664506863,0.15680766589775835,0.88,0.06642396608458574
+US_Bakken,80,196,D1+D6,Range + combined geochemical,Range bound plus S2 monotonic and S2–TOC fusion,0.71,Medium,Medium,Use with caution,0.0008344116308172,-0.01201545129673362,0.051806078491039055,0.51,0.013823464843807429

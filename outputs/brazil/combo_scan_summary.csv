@@ -1,0 +1,6 @@
+case,combo_id,detector_id,name_en,n_train,stability,risk_level,recommendation,delta_r2_median,delta_r2_q10,delta_r2_q90,p_delta_positive,delta_r2_mean
+Brazil_Espirito_Santo,E0,D0,Unconstrained baseline,80,N/A,N/A,Reference baseline,0.0,0.0,0.0,0.0,0.0
+Brazil_Espirito_Santo,E1,D2,GR–TOC monotonic,80,High,Low,Recommended,0.080536076180206,0.034799563223898856,0.19389154876269757,0.98,0.1000673316409538
+Brazil_Espirito_Santo,E2,D4,Resistivity–TOC monotonic,80,High,Low,Recommended,0.08020313844312635,0.0291703649613257,0.187647504412284,0.975,0.09599588098425008
+Brazil_Espirito_Santo,E3,D2+D4,GR + resistivity monotonic,80,High,Low,Recommended,0.1002019772745478,0.03209722205093653,0.24412611080369073,0.975,0.12292112076075268
+Brazil_Espirito_Santo,E4,D1+D6,Range + combined monotonic,80,High,Low,Recommended,0.1002019772745478,0.03209722205093653,0.24412611080369073,0.975,0.12292112076075268

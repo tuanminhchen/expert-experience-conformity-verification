@@ -1,0 +1,6 @@
+module,sample_random_delta_r2_median,well_blocked_delta_r2_median,well_blocked_p_delta_positive,direction
+D0,0.000,0.000,,Reference baseline
+D2,0.081,0.113,0.92,Supported
+D4,0.080,0.109,0.89,Supported
+D5,0.084,0.097,0.93,Supported
+D6,0.100,0.138,0.87,Supported
